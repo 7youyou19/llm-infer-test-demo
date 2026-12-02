@@ -1,0 +1,42 @@
+[
+  {
+    "id": "short_001",
+    "category": "short",
+    "text": "用一句话解释什么是 Transformer。"
+  },
+  {
+    "id": "short_002",
+    "category": "short",
+    "text": "Python 中 list 和 tuple 的核心区别是什么？"
+  },
+  {
+    "id": "short_003",
+    "category": "short",
+    "text": "KV Cache 的作用是什么？一句话概括。"
+  },
+  {
+    "id": "mid_001",
+    "category": "mid",
+    "text": "请分三点说明为什么大模型推理中 KV Cache 会随上下文长度线性增长，每点用两到三句话解释。"
+  },
+  {
+    "id": "mid_002",
+    "category": "mid",
+    "text": "解释 PagedAttention 的基本思路：它解决了传统 KV Cache 管理中的什么问题？用大约 150 字回答。"
+  },
+  {
+    "id": "mid_003",
+    "category": "mid",
+    "text": "连续批处理（continuous batching）和静态批处理的核心区别是什么？各适合什么场景？"
+  },
+  {
+    "id": "long_001",
+    "category": "long",
+    "text": "请写一段约 300 字的说明，比较 vLLM 的 PagedAttention 与 HuggingFace Transformers 默认 KV Cache 管理的区别，包括显存碎片、批处理效率和长上下文场景下的表现。"
+  },
+  {
+    "id": "long_002",
+    "category": "long",
+    "text": "假设你在一张 24GB 显存的 GPU 上部署 7B 模型，需要支持 4K 上下文和并发请求。请从显存预算的角度分析：模型权重、KV Cache、激活值各占多少，如何用 vLLM 的 gpu_memory_utilization 和 max_model_len 做权衡。"
+  }
+]

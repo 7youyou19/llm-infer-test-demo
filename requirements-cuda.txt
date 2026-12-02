@@ -1,0 +1,4 @@
+# 真实 vLLM 评测依赖（Linux + NVIDIA GPU）
+# 用法：pip install -r requirements-cuda.txt
+vllm>=0.8.0
+pytest>=8.0

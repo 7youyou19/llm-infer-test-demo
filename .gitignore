@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+results/
+*.csv
+.hf-cache/
+
+# uv 生成的 lockfile 要入库，保证复现
+# 不要忽略 uv.lock
+
+# 临时 sanity 脚本，不提交
+sanity.py
