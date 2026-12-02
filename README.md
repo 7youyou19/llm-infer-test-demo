@@ -1,4 +1,20 @@
-# vllm-eval
+# llm-infer-test-demo
+vLLM 推理自动化评测 Demo，面向大模型推理引擎测试方向
+
+## 项目说明
+vLLM原生不支持Windows，NCCL扩展在WSL环境编译报错，因此本项目设计两套执行链路：
+1. GPU真实推理链路：Linux + NVIDIA GPU环境，对接vLLM服务，完成时延、输出一致性评测
+2. Mock演示链路：CPU即可运行，模拟vLLM接口返回，完整保留测试用例、断言、报告生成逻辑，用于本地演示
+
+## 技术栈
+Python, pytest, vLLM, FastAPI(Mock Server)
+
+## 测试场景
+- 正常prompt输出校验
+- 边界输入、超长文本输入
+- 推理时延统计
+- 输出内容一致性回归测试
+
 
 Minimal **vLLM + pytest** eval harness: batch a fixed prompt set, record latency and VRAM.
 
