@@ -1,6 +1,6 @@
 # vllm-eval
 
-Minimal **vLLM + pytest** eval harness: batch a fixed prompt set, record latency and VRAM, and reproduce on GitHub.
+Minimal **vLLM + pytest** eval harness: batch a fixed prompt set, record latency and VRAM.
 
 同一套评测代码，内置两条轨道：
 
